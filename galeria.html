@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>7 cudów świata</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="George Mishkov">
+    <meta name="description" content="Strona o 7 nowych cudach świata">
+    <meta name="keywords"
+        content="7 cudów świata, Wielki Mur Chiński, Petra, Koloseum, Chichén Itzá, Machu Picchu, Taj Mahal, Chrystus Odkupiciel">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="sidebar">
+        <nav class="topnav" id="topnav">
+            <a href="index.html">7 cudów świata</a>
+            <a href="formularz.html">Formularz</a>
+            <a href="galeria.html" class="active">Galeria zdjęć</a>
+            <a href="javascript:void(0);" class="icon" onclick="hamburgerClick()">
+                <img class="hamburger-icon" src="media/hamburger.svg" alt="hamburger menu button">
+            </a>
+        </nav>
+
+        <div id="content">
+            <main>
+                <div class="logo-container">
+                    <img class="logo" src="media/Wielki Mur Chinski_small.jpg" alt="Wielki Mur Chiński">
+                    <img class="logo" src="media/Petra_small.jpg" alt="Petra">
+                    <img class="logo" src="media/Koloseum_small.jpg" alt="Koloseum">
+                    <img class="logo" src="media/Chichen Itza_small.jpg" alt="Chichén Itzá">
+                    <img class="logo" src="media/Machu Picchu_small.jpg" alt="Machu Picchu">
+                    <img class="logo" src="media/Taj Mahal_small.jpg" alt="Taj Mahal">
+                    <img class="logo" src="media/Chrystus Odkupiciel_small.jpg" alt="Chrystus Odkupiciel">
+                    <img class="logo" src="media/Wielki Mur Chinski_small.jpg" alt="Wielki Mur Chiński">
+                </div>
+    
+                <h1 id="galeria">Galeria zdjęć</h1>
+    
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <a href="media/Wielki Mur Chinski.jpg" target="_blank">
+                            <img src="media/Wielki Mur Chinski_small.jpg" alt="Wielki Mur Chiński">
+                        </a>
+                        <div class="desc">Wielki Mur Chiński</div>
+                    </div>
+                    <div class="gallery-item">
+                        <a href="media/Petra.jpg" target="_blank">
+                            <img src="media/Petra_small.jpg" alt="Petra">
+                        </a>
+                        <div class="desc">Petra</div>
+                    </div>
+                    <div class="gallery-item">
+                        <a href="media/Koloseum.jpg" target="_blank">
+                            <img src="media/Koloseum_small.jpg" alt="Koloseum">
+                        </a>
+                        <div class="desc">Koloseum</div>
+                    </div>
+                    <div class="gallery-item">
+                        <a href="media/Chichen Itza.jpg" target="_blank">
+                            <img src="media/Chichen Itza_small.jpg" alt="Chichén Itzá">
+                        </a>
+                        <div class="desc">Chichén Itzá</div>
+                    </div>
+                    <div class="gallery-item">
+                        <a href="media/Machu Picchu.jpg" target="_blank">
+                            <img src="media/Machu Picchu_small.jpg" alt="Machu Picchu">
+                        </a>
+                        <div class="desc">Machu Picchu</div>
+                    </div>
+                    <div class="gallery-item">
+                        <a href="media/Taj Mahal.jpg" target="_blank">
+                            <img src="media/Taj Mahal_small.jpg" alt="Taj Mahal">
+                        </a>
+                        <div class="desc">Taj Mahal</div>
+                    </div>
+                    <div class="gallery-item">
+                        <a href="media/Chrystus Odkupiciel.jpg" target="_blank">
+                            <img src="media/Chrystus Odkupiciel_small.jpg" alt="Chrystus Odkupiciel">
+                        </a>
+                        <div class="desc">Chrystus Odkupiciel</div>
+                    </div>
+                </div>
+    
+            </main>
+    
+            <footer>George Mishkov 2tb</footer>
+        </div>
+    </div>
+
+    <script>
+        function hamburgerClick() {
+            let topnav = document.getElementById("topnav");
+            if (topnav.className === "topnav") {
+                topnav.className += " open";
+            } else {
+                topnav.className = "topnav";
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>7 cudów świata</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="George Mishkov">
+    <meta name="description" content="Strona o 7 nowych cudach świata">
+    <meta name="keywords"
+        content="7 cudów świata, Wielki Mur Chiński, Petra, Koloseum, Chichén Itzá, Machu Picchu, Taj Mahal, Chrystus Odkupiciel">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="sidebar">
+        <nav class="topnav" id="topnav">
+            <a href="index.html">7 cudów świata</a>
+            <a href="formularz.html" class="active">Formularz</a>
+            <a href="galeria.html">Galeria zdjęć</a>
+            <a href="javascript:void(0);" class="icon" onclick="hamburgerClick()">
+                <img class="hamburger-icon" src="media/hamburger.svg" alt="hamburger menu button">
+            </a>
+        </nav>
+
+        <div id="content">
+            <main>
+                <div class="logo-container">
+                    <img class="logo" src="media/Wielki Mur Chinski_small.jpg" alt="Wielki Mur Chiński">
+                    <img class="logo" src="media/Petra_small.jpg" alt="Petra">
+                    <img class="logo" src="media/Koloseum_small.jpg" alt="Koloseum">
+                    <img class="logo" src="media/Chichen Itza_small.jpg" alt="Chichén Itzá">
+                    <img class="logo" src="media/Machu Picchu_small.jpg" alt="Machu Picchu">
+                    <img class="logo" src="media/Taj Mahal_small.jpg" alt="Taj Mahal">
+                    <img class="logo" src="media/Chrystus Odkupiciel_small.jpg" alt="Chrystus Odkupiciel">
+                    <img class="logo" src="media/Wielki Mur Chinski_small.jpg" alt="Wielki Mur Chiński">
+                </div>
+
+                <h1 id="formularz">Formularz</h1>
+
+                <form>
+                    <p>W którym roku została ogłoszona lista nowych 7 cudów świata?</p>
+                    <input type="radio" id="rok-2006" name="rok" value="2006" required>
+                    <label for="rok-2006">2006</label><br>
+                    <input type="radio" id="rok-2007" name="rok" value="2007" required>
+                    <label for="rok-2007">2007</label><br>
+                    <input type="radio" id="rok-2008" name="rok" value="2008" required>
+                    <label for="rok-2008">2008</label><br>
+                    <input type="radio" id="rok-2009" name="rok" value="2009" required>
+                    <label for="rok-2009">2009</label><br>
+
+                    <p>Które z nowych 7 cudów świata odwiedziłeś/aś?</p>
+                    <input type="checkbox" id="wielki-mur-chinski" name="odwiedzone" value="wielki-mur-chinski">
+                    <label for="wielki-mur-chinski">Wielki Mur Chiński</label><br>
+                    <input type="checkbox" id="petra" name="odwiedzone" value="petra">
+                    <label for="petra">Petra</label><br>
+                    <input type="checkbox" id="koloseum" name="odwiedzone" value="koloseum">
+                    <label for="koloseum">Koloseum</label><br>
+                    <input type="checkbox" id="chichen-itza" name="odwiedzone" value="chichen-itza">
+                    <label for="chichen-itza">Chichén Itzá</label><br>
+                    <input type="checkbox" id="machu-picchu" name="odwiedzone" value="machu-picchu">
+                    <label for="machu-picchu">Machu Picchu</label><br>
+                    <input type="checkbox" id="taj-mahal" name="odwiedzone" value="taj-mahal">
+                    <label for="taj-mahal">Taj Mahal</label><br>
+                    <input type="checkbox" id="chrystus-odkupiciel" name="odwiedzone" value="chrystus-odkupiciel">
+                    <label for="chrystus-odkupiciel">Chrystus Odkupiciel</label><br>
+
+                    <p>Ile kropek jest na tej stronie?</p>
+                    <input type="number" name="kropki" required><br>
+
+                    <br>
+                    <input type="submit">
+                    <input type="reset">
+                </form>
+            </main>
+
+            <footer>George Mishkov 2tb</footer>
+        </div>
+    </div>
+
+    <script>
+        function hamburgerClick() {
+            let topnav = document.getElementById("topnav");
+            if (topnav.className === "topnav") {
+                topnav.className += " open";
+            } else {
+                topnav.className = "topnav";
+            }
+        }
+    </script>
+</body>
+
+</html>
